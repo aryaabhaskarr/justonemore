@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>🐻 Final Mission</title>
+
+<style>
+
+body{
+background:linear-gradient(135deg,#ffd6e7,#d8f3ff,#fff4b8);
+font-family:Comic Sans MS,sans-serif;
+text-align:center;
+overflow:hidden;
+height:100vh;
+margin:0;
+}
+
+h1{
+margin-top:30px;
+color:#444;
+}
+
+#bear{
+font-size:120px;
+cursor:pointer;
+transition:0.2s;
+}
+
+#bear:hover{
+transform:scale(1.1);
+}
+
+#message{
+font-size:22px;
+margin-top:20px;
+color:#444;
+}
+
+.star{
+position:absolute;
+font-size:50px;
+cursor:pointer;
+}
+
+#secret{
+display:none;
+background:white;
+padding:20px;
+border-radius:20px;
+width:70%;
+margin:auto;
+margin-top:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🐻 Help Bear Cheer Up Josh!</h1>
+
+<p>Collect all 5 stars to unlock a secret message ❤️</p>
+
+<div id="bear">🐻</div>
+
+<div id="message">
+Stars Collected: <span id="score">0</span>/5
+</div>
+
+<div class="star" style="left:10%;top:25%;" onclick="collect(this)">⭐</div>
+<div class="star" style="left:80%;top:20%;" onclick="collect(this)">⭐</div>
+<div class="star" style="left:25%;top:65%;" onclick="collect(this)">⭐</div>
+<div class="star" style="left:70%;top:60%;" onclick="collect(this)">⭐</div>
+<div class="star" style="left:50%;top:40%;" onclick="collect(this)">⭐</div>
+
+<div id="secret">
+
+<h2>🏆 Secret Message Unlocked 🏆</h2>
+
+<p>
+
+Hi Josh ❤️
+
+I know some of your exams may not have gone exactly how you wanted.
+
+And I know that's probably sitting in the back of your mind right now.
+
+But Bear and I have checked the mission logs and we've reached an important conclusion:
+
+✨ You only have ONE exam left. ✨
+
+So your next quest is very simple:
+
+📚 Finish your final exam.
+
+🐻 Stop being mean to yourself.
+
+❤️ Come see me.
+
+That's it.
+
+That's the mission.
+
+And if it helps, I'm extremely excited about the third objective. 🥺
+
+</p>
+
+</div>
+
+<script>
+
+let score = 0;
+
+function collect(star){
+
+star.style.display = "none";
+
+score++;
+
+document.getElementById("score").innerText = score;
+
+if(score == 5){
+
+document.getElementById("secret").style.display = "block";
+
+document.getElementById("bear").innerHTML = "🧸🎉";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
